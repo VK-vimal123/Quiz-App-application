@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>General Knowledge Quiz</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main class="quiz-container" role="main">
+			<div class="top-bar">
+				<div class="progress-wrap">
+					<div class="progress-bar" id="progressBar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+				</div>
+				<div class="header">
+					<div class="title">General Knowledge Quiz</div>
+					<div class="meta">
+						<div class="progress" id="progress">Question 1 / 35</div>
+						<div class="timer" id="timer" aria-live="polite">20s</div>
+					</div>
+				</div>
+			</div>
+
+			<section class="card" id="card">
+				<div class="question" id="question"></div>
+				<div class="options" id="options" role="list"></div>
+				<div class="controls">
+					<div class="small" id="feedback"></div>
+					<button id="nextBtn" class="btn" disabled>Next</button>
+				</div>
+			</section>
+
+			<section class="card result" id="result" style="display:none"></section>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+</html>

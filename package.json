@@ -1,0 +1,11 @@
+{
+  "name": "general-knowledge-quiz",
+  "version": "1.0.0",
+  "description": "Simple General Knowledge Quiz (HTML/CSS/JS)",
+  "scripts": {
+    "start": "npx http-server -p 8000",
+    "serve:py": "py -3 -m http.server 8000"
+  },
+  "author": "",
+  "license": "MIT"
+}
